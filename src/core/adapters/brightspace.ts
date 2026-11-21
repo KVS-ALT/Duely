@@ -20,19 +20,20 @@ export function orgUnit(location: string): string {
     return location.trim();
 }
 
-// // Brightspace names courses "CODE - Name", so the full name is everything after the first " - " (e.g. "Data Structures II"); undefined if there's no " - "
+/** Brightspace names courses "CODE - Name", so the full name is everything after the first " - " (e.g. "Data Structures II"); undefined if there's no " - " */
 export function courseName(unit: string): string | undefined {
   const i = unit.indexOf(" - ");
   if (i === -1) return undefined;
   return unit.slice(i + 3).trim();
 }
+
 /** Turn one Brightspace event into a Deadline, or null if it isn't a deadline. */
 export function brightspaceDeadline(event: RawEvent): Deadline | null {
-  // Step 1: is it a deadline, and what kind?
+  // Check if it is a deadline and what kind
   const summary = event.summary.trim();
   const marker = summary.match(SUFFIX)?.[1];
 
-  let kind: DeadlineKind;
+  let kind: DeadlineKind;   
   if (!marker) {
     if (!WORTH_KEEPING.test(summary)) return null;
     kind = /\bdue\b/i.test(summary) ? "due" : "event";
@@ -42,11 +43,11 @@ export function brightspaceDeadline(event: RawEvent): Deadline | null {
     kind = ENDS.test(marker) ? "closes" : "due";
   }
 
-  // Step 2: which course?
+  // Check which course
   const unit = orgUnit(event.location);
   const code = findCourseCode(unit, summary);
 
-  // Step 3: build the clean Deadline.
+  // Check the rest and build the clean Deadline
   return {
     kind,
     course: code ?? (unit || "Other"),
