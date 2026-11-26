@@ -6,6 +6,7 @@
   "license": "MIT",
   "author": "Keith Singh",
   "scripts": {
+    "dev": "tsx src/cli/index.ts",
     "test": "vitest run",
     "typecheck": "tsc"
   },
@@ -14,10 +15,13 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.6",
+    "tsx": "^4.23.15",
     "typescript": "^5.9.3",
     "vitest": "^5.1.0"
   },
   "dependencies": {
-    "node-ical": "^0.27.6"
+    "cli-table3": "^0.6.5",
+    "node-ical": "^0.27.6",
+    "picocolors": "^1.1.1"
   }
 }
