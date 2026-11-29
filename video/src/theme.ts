@@ -8,7 +8,13 @@ export const C = {
   fg3: "#626873",
   accent: "#f5b841",
   orange: "#ff9b45",
+  red: "#ff6161",
+  green: "#7fd49a",
+  coral: "#ff8a7a",
+  cyan: "#73c8e6",
 };
+
+export const KIND_COLOR: Record<string, string> = { due: C.accent, closes: C.coral, event: C.cyan };
 
 export const FONTS = {
   // Terminal output: DejaVu Sans Mono has every box-drawing and block character duely draws.
