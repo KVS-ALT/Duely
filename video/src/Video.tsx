@@ -508,7 +508,7 @@ function EndCard({ vertical }: { vertical: boolean }) {
       <Wordmark size={vertical ? 140 : 160} cursor={onBeat(frame)} />
       <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 24, fontFamily: FONTS.text, fontSize: vertical ? 44 : 40 }}>
         <div style={{ opacity: l1, transform: `translateY(${(1 - l1) * 16}px)`, color: C.fg1 }}>
-          <span style={{ color: C.accent }}>$ </span>npm i -g duely-cli
+          <span style={{ color: C.accent }}>$ </span>npm i -g cli-duely
         </div>
         <div style={{ opacity: l2, transform: `translateY(${(1 - l2) * 16}px)`, color: C.fg3 }}>github.com/KVS-ALT/Duely</div>
       </div>
