@@ -6,7 +6,7 @@ const DUE = blockWord("due");
 const LY = blockWord("ly");
 
 /**
- * The big wordmark: "due" as dark letters on a marigold highlighter block, "ly" in plain light text.
+ * The big wordmark: "due" as dark letters on a sky-blue highlighter block, "ly" in plain light text.
  * Shown on --help and during first-run setup, not on every run.
  */
 export function Logo({ tagline = true }: { tagline?: boolean }) {
@@ -14,7 +14,7 @@ export function Logo({ tagline = true }: { tagline?: boolean }) {
     <Box flexDirection="column" paddingX={1}>
       {DUE.map((row, i) => (
         <Box key={i}>
-          <Text backgroundColor={palette.accent} color={palette.ink950}>
+          <Text backgroundColor={palette.brand} color={palette.ink950}>
             {` ${row} `}
           </Text>
           <Text color={palette.fg1}>{row.length ? ` ${LY[i]}` : ""}</Text>
@@ -29,7 +29,7 @@ export function Logo({ tagline = true }: { tagline?: boolean }) {
 export function Wordmark() {
   return (
     <Text bold>
-      <Text backgroundColor={palette.accent} color={palette.ink950}>
+      <Text backgroundColor={palette.brand} color={palette.ink950}>
         due
       </Text>
       <Text color={palette.fg1}>ly</Text>

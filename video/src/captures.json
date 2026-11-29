@@ -19,7 +19,7 @@
     "text": "due",
     "fg": "#0e0f11",
     "bold": true,
-    "bg": "#f5b841"
+    "bg": "#7cc4ff"
    },
    {
     "text": "ly",
@@ -562,7 +562,7 @@
     "text": "due",
     "fg": "#0e0f11",
     "bold": true,
-    "bg": "#f5b841"
+    "bg": "#7cc4ff"
    },
    {
     "text": "ly",
@@ -889,7 +889,7 @@
    },
    {
     "text": "    █           ",
-    "bg": "#f5b841",
+    "bg": "#7cc4ff",
     "fg": "#0e0f11"
    },
    {
@@ -903,7 +903,7 @@
    },
    {
     "text": " ▄▀▀█ █  █ ▄██▄ ",
-    "bg": "#f5b841",
+    "bg": "#7cc4ff",
     "fg": "#0e0f11"
    },
    {
@@ -917,7 +917,7 @@
    },
    {
     "text": " ▀▄▄█ ▀▄▄█ ▀▄▄▄ ",
-    "bg": "#f5b841",
+    "bg": "#7cc4ff",
     "fg": "#0e0f11"
    },
    {
@@ -935,7 +935,7 @@
    },
    {
     "text": "                ",
-    "bg": "#f5b841",
+    "bg": "#7cc4ff",
     "fg": "#0e0f11"
    },
    {
@@ -1426,43 +1426,7 @@
     "bold": false
    },
    {
-    "text": " 7",
-    "fg": "#7fd49a",
-    "bold": false
-   },
-   {
-    "text": "ms",
-    "fg": "#626873",
-    "bold": false
-   }
-  ],
-  [
-   {
-    "text": " "
-   },
-   {
-    "text": "✓",
-    "fg": "#7fd49a"
-   },
-   {
-    "text": " test/filter.test.ts "
-   },
-   {
-    "text": "(",
-    "fg": "#626873"
-   },
-   {
-    "text": "14 tests",
-    "fg": "#626873",
-    "bold": false
-   },
-   {
-    "text": ")",
-    "fg": "#626873",
-    "bold": false
-   },
-   {
-    "text": " 7",
+    "text": " 9",
     "fg": "#7fd49a",
     "bold": false
    },
@@ -1498,7 +1462,7 @@
     "bold": false
    },
    {
-    "text": " 10",
+    "text": " 12",
     "fg": "#7fd49a",
     "bold": false
    },
@@ -1517,14 +1481,14 @@
     "fg": "#7fd49a"
    },
    {
-    "text": " test/redact.test.ts "
+    "text": " test/filter.test.ts "
    },
    {
     "text": "(",
     "fg": "#626873"
    },
    {
-    "text": "5 tests",
+    "text": "14 tests",
     "fg": "#626873",
     "bold": false
    },
@@ -1534,7 +1498,7 @@
     "bold": false
    },
    {
-    "text": " 6",
+    "text": " 12",
     "fg": "#7fd49a",
     "bold": false
    },
@@ -1570,7 +1534,43 @@
     "bold": false
    },
    {
-    "text": " 27",
+    "text": " 28",
+    "fg": "#7fd49a",
+    "bold": false
+   },
+   {
+    "text": "ms",
+    "fg": "#626873",
+    "bold": false
+   }
+  ],
+  [
+   {
+    "text": " "
+   },
+   {
+    "text": "✓",
+    "fg": "#7fd49a"
+   },
+   {
+    "text": " test/redact.test.ts "
+   },
+   {
+    "text": "(",
+    "fg": "#626873"
+   },
+   {
+    "text": "5 tests",
+    "fg": "#626873",
+    "bold": false
+   },
+   {
+    "text": ")",
+    "fg": "#626873",
+    "bold": false
+   },
+   {
+    "text": " 5",
     "fg": "#7fd49a",
     "bold": false
    },
@@ -1606,7 +1606,7 @@
     "bold": false
    },
    {
-    "text": " 34",
+    "text": " 30",
     "fg": "#7fd49a",
     "bold": false
    },
@@ -1642,7 +1642,7 @@
     "bold": false
    },
    {
-    "text": " 60",
+    "text": " 54",
     "fg": "#7fd49a",
     "bold": false
    },
@@ -1678,7 +1678,7 @@
     "bold": false
    },
    {
-    "text": " 6",
+    "text": " 7",
     "fg": "#7fd49a",
     "bold": false
    },
@@ -1750,7 +1750,7 @@
     "bold": false
    },
    {
-    "text": " 87",
+    "text": " 89",
     "fg": "#7fd49a",
     "bold": false
    },
@@ -1808,7 +1808,7 @@
     "fg": "#626873"
    },
    {
-    "text": " 06:39:40",
+    "text": " 07:19:07",
     "fg": "#626873",
     "bold": false
    }
@@ -1819,12 +1819,12 @@
     "fg": "#626873"
    },
    {
-    "text": " 496ms",
+    "text": " 497ms",
     "fg": "#626873",
     "bold": false
    },
    {
-    "text": " (import 48%, tests 26%, transform 21%, worker 5%)",
+    "text": " (import 53%, tests 27%, transform 14%, worker 6%)",
     "fg": "#626873",
     "bold": false
    }

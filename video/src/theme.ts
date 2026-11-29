@@ -6,7 +6,8 @@ export const C = {
   fg1: "#e8e9eb",
   fg2: "#a8adb5",
   fg3: "#626873",
-  accent: "#f5b841",
+  accent: "#f5b841", // marigold: the "due soon" color
+  brand: "#7cc4ff", // sky blue: the logo, cursor, prompt and highlights
   orange: "#ff9b45",
   red: "#ff6161",
   green: "#7fd49a",

@@ -65,7 +65,7 @@ export function App(props: AppProps) {
   if (state.status === "loading") {
     return (
       <Box paddingX={1} marginY={1}>
-        <Text color={palette.accent}>
+        <Text color={palette.brand}>
           <Spinner type="dots" />
         </Text>
         <Text> {props.loadingLabel}</Text>

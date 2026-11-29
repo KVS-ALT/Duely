@@ -73,9 +73,9 @@ export function DuelyVideo({ withMusic = true }: { withMusic?: boolean }) {
 function Wordmark({ shown = 5, size, cursor }: { shown?: number; size: number; cursor: boolean }) {
   return (
     <div style={{ fontFamily: FONTS.display, fontWeight: 800, fontSize: size, letterSpacing: "-0.04em", color: C.fg1, display: "flex", alignItems: "center" }}>
-      <span style={{ color: C.accent, marginRight: "0.35em" }}>{">"}</span>
+      <span style={{ color: C.brand, marginRight: "0.35em" }}>{">"}</span>
       {"duely".slice(0, shown)}
-      <span style={{ display: "inline-block", width: "0.55em", height: "0.95em", marginLeft: "0.06em", background: cursor ? C.accent : "transparent" }} />
+      <span style={{ display: "inline-block", width: "0.55em", height: "0.95em", marginLeft: "0.06em", background: cursor ? C.brand : "transparent" }} />
     </div>
   );
 }
@@ -185,8 +185,8 @@ function Setup({ vertical, font }: { vertical: boolean; font: number }) {
                       fontSize: vertical ? 32 : 30,
                       padding: "10px 20px",
                       borderRadius: 3,
-                      border: `1px solid ${last ? C.accent : C.rule}`,
-                      background: last ? C.accent : C.window,
+                      border: `1px solid ${last ? C.brand : C.rule}`,
+                      background: last ? C.brand : C.window,
                       color: last ? C.bg : C.fg1,
                     }}
                   >
@@ -304,8 +304,8 @@ function Engine({ vertical, font }: { vertical: boolean; font: number }) {
                       fontSize: vertical ? 25 : 28,
                       padding: vertical ? "8px 13px" : "9px 18px",
                       borderRadius: 3,
-                      border: `1px solid ${on > 0.5 ? C.accent : C.rule}`,
-                      color: on > 0.5 ? C.accent : C.fg3,
+                      border: `1px solid ${on > 0.5 ? C.brand : C.rule}`,
+                      color: on > 0.5 ? C.brand : C.fg3,
                       transform: `scale(${1 + 0.08 * Math.sin(Math.PI * Math.min(1, on))})`,
                     }}
                   >
@@ -374,7 +374,7 @@ const ENTRIES: Entry[] = [
     enter: 81.5,
     output: [
       [{ text: "config: ~/.config/duely/config.json" }],
-      [{ text: "feed:   " }, { text: cap.redacted, fg: C.accent }, { text: " (from config)", fg: C.fg3 }],
+      [{ text: "feed:   " }, { text: cap.redacted, fg: C.brand }, { text: " (from config)", fg: C.fg3 }],
     ],
   },
   { command: "npm test", at: 85, enter: 86.5, output: cap.tests, gap: 2 },
@@ -508,7 +508,7 @@ function EndCard({ vertical }: { vertical: boolean }) {
       <Wordmark size={vertical ? 140 : 160} cursor={onBeat(frame)} />
       <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 24, fontFamily: FONTS.text, fontSize: vertical ? 44 : 40 }}>
         <div style={{ opacity: l1, transform: `translateY(${(1 - l1) * 16}px)`, color: C.fg1 }}>
-          <span style={{ color: C.accent }}>$ </span>npm i -g cli-duely
+          <span style={{ color: C.brand }}>$ </span>npm i -g cli-duely
         </div>
         <div style={{ opacity: l2, transform: `translateY(${(1 - l2) * 16}px)`, color: C.fg3 }}>github.com/KVS-ALT/Duely</div>
       </div>
