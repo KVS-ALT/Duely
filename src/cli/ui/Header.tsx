@@ -1,9 +1,9 @@
 import { Box, Spacer, Text } from "ink";
-import Gradient from "ink-gradient";
 import { urgency, type Urgency } from "../../core/filter.js";
 import type { Deadline } from "../../core/types.js";
 import { clock } from "./format.js";
-import { palette, wordmarkGradient } from "./theme.js";
+import { Wordmark } from "./Logo.js";
+import { palette, urgencyColor } from "./theme.js";
 
 interface Props {
   deadlines: Deadline[];
@@ -12,7 +12,7 @@ interface Props {
   course?: string;
 }
 
-/** The rounded box at the top: wordmark, clock, and a summary of how urgent things are. */
+/** The top of the screen: wordmark and clock, then a one-line summary of how urgent things are. */
 export function Header({ deadlines, now, days, course }: Props) {
   const count = (u: Urgency) => deadlines.filter((d) => urgency(d.due, now) === u).length;
   const urgent = count("urgent");
@@ -21,33 +21,29 @@ export function Header({ deadlines, now, days, course }: Props) {
   const n = deadlines.length;
 
   return (
-    <Box borderStyle="round" borderColor={palette.mauve} paddingX={2} flexDirection="column">
+    <Box borderStyle="single" borderColor={palette.ink700} paddingX={1} flexDirection="column">
       <Box>
-        <Gradient colors={wordmarkGradient}>
-          <Text bold>✦ duely</Text>
-        </Gradient>
-        <Text color={palette.dim}>  see what's due</Text>
+        <Wordmark />
+        <Text color={palette.fg3}>  see what's due.</Text>
         <Spacer />
-        <Text color={palette.dim}>{clock(now)}</Text>
+        <Text color={palette.fg3}>{clock(now)}</Text>
       </Box>
 
       <Box marginTop={1}>
-        <Text bold>
+        <Text color={palette.fg1} bold>
           {n} deadline{n === 1 ? "" : "s"}
         </Text>
-        <Text>
+        <Text color={palette.fg2}>
           {" "}in the next {days} day{days === 1 ? "" : "s"}
           {course ? ` for ${course.toUpperCase()}` : ""}
         </Text>
-      </Box>
-
-      {n > 0 && (
-        <Box gap={3}>
-          {urgent > 0 && <Text color={palette.red}>● {urgent} within 24h</Text>}
-          {soon > 0 && <Text color={palette.yellow}>● {soon} within 3 days</Text>}
-          {later > 0 && <Text color={palette.dim}>● {later} later</Text>}
+        <Spacer />
+        <Box gap={2}>
+          {urgent > 0 && <Text color={urgencyColor.urgent}>● {urgent} within 24h</Text>}
+          {soon > 0 && <Text color={urgencyColor.soon}>● {soon} within 3 days</Text>}
+          {later > 0 && <Text color={urgencyColor.later}>● {later} later</Text>}
         </Box>
-      )}
+      </Box>
     </Box>
   );
 }

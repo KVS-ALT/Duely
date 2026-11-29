@@ -4,7 +4,7 @@ import { urgency, type CourseGroup as Group } from "../../core/filter.js";
 import { timeLeft } from "../../core/time.js";
 import type { Deadline } from "../../core/types.js";
 import { barCells, dueParts } from "./format.js";
-import { kindLabel, palette, urgencyColor } from "./theme.js";
+import { kindColor, palette, urgencyColor } from "./theme.js";
 
 const BAR_WIDTH = 10;
 
@@ -17,6 +17,8 @@ export interface RowOptions {
   compact: boolean;
   /** How many characters the title column gets. */
   titleWidth: number;
+  /** Total width, so the section rule can stretch to the edge. */
+  width: number;
 }
 
 // Widths of the fixed columns (dot, kind, day, time, countdown) plus the gaps between them.
@@ -26,15 +28,24 @@ export const BAR_COLUMN = BAR_WIDTH + 2;
 // We shorten titles ourselves, because Ink can't shorten text that's wrapped in a link.
 const fit = (s: string, max: number) => (s.length > max ? `${s.slice(0, Math.max(1, max - 1))}…` : s);
 
-/** One course: a colored badge with its name, then one row per deadline. */
-export function CourseGroup({ group, color, ...opts }: { group: Group; color: string } & RowOptions) {
+/**
+ * One course: a section header ("CP264  Data Structures II ───── 2"), then one row per deadline.
+ * The rule is drawn with ─ characters, like real terminal output.
+ */
+export function CourseGroup({ group, ...opts }: { group: Group } & RowOptions) {
+  const label = `${group.course}${group.courseName ? `  ${group.courseName}` : ""}`;
+  const count = String(group.items.length);
+  const rule = Math.max(3, opts.width - 2 - label.length - count.length - 4);
+
   return (
     <Box flexDirection="column" marginTop={1}>
       <Box>
-        <Text backgroundColor={color} color={palette.base} bold>
-          {` ${group.course} `}
+        <Text color={palette.fg1} bold>
+          {group.course}
         </Text>
-        {group.courseName && <Text color={palette.dim}>  {group.courseName}</Text>}
+        {group.courseName && <Text color={palette.fg3}>  {group.courseName}</Text>}
+        <Text color={palette.ink700}> {"─".repeat(rule)} </Text>
+        <Text color={palette.fg3}>{count}</Text>
       </Box>
       {group.items.map((d, i) => (
         <Row key={`${d.title}-${d.due.getTime()}-${i}`} deadline={d} {...opts} />
@@ -51,16 +62,12 @@ function Row({ deadline: d, now, days, links, compact, titleWidth }: { deadline:
   const { day, time } = dueParts(d.due);
   const filled = barCells(d.due, now, days, BAR_WIDTH);
 
-  const title = (
-    <Text color={later ? undefined : color} dimColor={later}>
-      {fit(d.title, titleWidth)}
-    </Text>
-  );
+  const title = <Text color={later ? palette.fg2 : palette.fg1}>{fit(d.title, titleWidth)}</Text>;
 
   return (
     <Box paddingLeft={1}>
       <Box width={3} flexShrink={0}>
-        <Text color={color}>{u === "urgent" ? "◆" : "●"}</Text>
+        <Text color={color}>●</Text>
       </Box>
       <Box flexGrow={1} flexShrink={1} minWidth={12} marginRight={2}>
         {links && d.url ? (
@@ -72,15 +79,13 @@ function Row({ deadline: d, now, days, links, compact, titleWidth }: { deadline:
         )}
       </Box>
       <Box width={8} flexShrink={0}>
-        <Text color={palette.dim} italic={d.kind !== "due"}>
-          {kindLabel[d.kind]}
-        </Text>
+        <Text color={kindColor[d.kind]}>{d.kind}</Text>
       </Box>
       <Box width={13} flexShrink={0}>
-        <Text dimColor={later}>{day}</Text>
+        <Text color={later ? palette.fg3 : palette.fg2}>{day}</Text>
       </Box>
       <Box width={10} flexShrink={0}>
-        <Text dimColor={later}>{time}</Text>
+        <Text color={later ? palette.fg3 : palette.fg2}>{time}</Text>
       </Box>
       {!compact && (
         <Box width={BAR_COLUMN} flexShrink={0}>
@@ -89,7 +94,7 @@ function Row({ deadline: d, now, days, links, compact, titleWidth }: { deadline:
         </Box>
       )}
       <Box width={11} flexShrink={0} justifyContent="flex-end">
-        <Text color={color} bold={u === "urgent"} dimColor={later}>
+        <Text color={color} bold={!later}>
           {timeLeft(d.due, now)}
         </Text>
       </Box>

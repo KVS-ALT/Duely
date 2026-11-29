@@ -1,37 +1,31 @@
 import type { Urgency } from "../../core/filter.js";
 import type { DeadlineKind } from "../../core/types.js";
 
-// Catppuccin Mocha-inspired colors. Ink falls back gracefully on terminals without full color.
+// Colors from the Duely Design System: warm near-black inks, one marigold accent.
+// Marigold is also literally the "due soon" color, so it carries meaning, not just decoration.
 export const palette = {
-  red: "#f38ba8",
-  yellow: "#f9e2af",
-  green: "#a6e3a1",
-  blue: "#89b4fa",
-  mauve: "#cba6f7",
-  pink: "#f5c2e7",
-  teal: "#94e2d5",
-  peach: "#fab387",
-  sky: "#89dceb",
-  dim: "#6c7086",
-  track: "#45475a", // the empty part of the urgency bar
-  base: "#1e1e2e", // dark text drawn on top of the colored course badges
+  ink950: "#0e0f11",
+  ink700: "#2f333a", // hairlines and rules
+  fg1: "#e8e9eb", // main text
+  fg2: "#a8adb5", // secondary text
+  fg3: "#626873", // dim text
+  accent: "#f5b841", // marigold
+  red: "#ff6161",
+  orange: "#ff9b45",
+  green: "#7fd49a",
+  track: "#2f333a", // the empty part of the urgency bar
 };
 
-export const wordmarkGradient = [palette.blue, palette.mauve, palette.pink];
-
+// Overdue red, today orange, soon marigold, later green.
 export const urgencyColor: Record<Urgency, string> = {
-  overdue: palette.mauve,
-  urgent: palette.red,
-  soon: palette.yellow,
-  later: palette.dim,
+  overdue: palette.red,
+  urgent: palette.orange,
+  soon: palette.accent,
+  later: palette.green,
 };
 
-export const kindLabel: Record<DeadlineKind, string> = {
-  due: "due",
-  closes: "closes",
-  event: "event",
+export const kindColor: Record<DeadlineKind, string> = {
+  due: "#f5b841",
+  closes: "#ff8a7a",
+  event: "#73c8e6",
 };
-
-// Each course gets its own badge color, in the order the courses appear.
-const courseColors = [palette.teal, palette.blue, palette.peach, palette.mauve, palette.sky, palette.pink, palette.green];
-export const courseColor = (index: number) => courseColors[index % courseColors.length]!;

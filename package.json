@@ -10,11 +10,21 @@
     "url": "git+https://github.com/KVS-ALT/Duely.git"
   },
   "homepage": "https://github.com/KVS-ALT/Duely#readme",
-  "keywords": ["brightspace", "d2l", "lms", "ical", "deadlines", "students", "cli"],
+  "keywords": [
+    "brightspace",
+    "d2l",
+    "lms",
+    "ical",
+    "deadlines",
+    "students",
+    "cli"
+  ],
   "bin": {
     "duely": "dist/cli.js"
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "scripts": {
     "dev": "tsx src/cli/index.ts",
     "build": "tsup",
@@ -37,7 +47,6 @@
   "dependencies": {
     "cli-table3": "^0.6.5",
     "ink": "^8.0.0",
-    "ink-gradient": "^4.0.1",
     "ink-link": "^5.0.0",
     "ink-spinner": "^5.0.0",
     "node-ical": "^0.27.6",
