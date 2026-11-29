@@ -820,6 +820,68 @@
    }
   ]
  ],
+ "json": [
+  [
+   {
+    "text": "["
+   }
+  ],
+  [
+   {
+    "text": "  {"
+   }
+  ],
+  [
+   {
+    "text": "    \"course\": \"CP264\","
+   }
+  ],
+  [
+   {
+    "text": "    \"courseName\": \"Data Structures II\","
+   }
+  ],
+  [
+   {
+    "text": "    \"title\": \"Assignment 04\","
+   }
+  ],
+  [
+   {
+    "text": "    \"kind\": \"due\","
+   }
+  ],
+  [
+   {
+    "text": "    \"due\": \"2026-11-26T23:59:00.000Z\","
+   }
+  ],
+  [
+   {
+    "text": "    \"hoursLeft\": 6,"
+   }
+  ],
+  [
+   {
+    "text": "    \"urgency\": \"urgent\","
+   }
+  ],
+  [
+   {
+    "text": "    \"url\": null"
+   }
+  ],
+  [
+   {
+    "text": "  }"
+   }
+  ],
+  [
+   {
+    "text": "]"
+   }
+  ]
+ ],
  "logo": [
   [
    {
@@ -879,6 +941,892 @@
    {
     "text": "    ▄▄▄▀",
     "fg": "#e8e9eb"
+   }
+  ]
+ ],
+ "redacted": "https://mylearningspace.wlu.ca/…",
+ "raw": [
+  {
+   "text": "BEGIN:VCALENDAR",
+   "event": -1
+  },
+  {
+   "text": "VERSION:2.0",
+   "event": -1
+  },
+  {
+   "text": "PRODID:-//D2L//NONSGML v1.0//EN",
+   "event": -1
+  },
+  {
+   "text": "BEGIN:VEVENT",
+   "event": 0
+  },
+  {
+   "text": "UID:a1@example.edu",
+   "event": 0
+  },
+  {
+   "text": "DTSTAMP:20261020T120000Z",
+   "event": 0
+  },
+  {
+   "text": "DTSTART:20261029T035900Z",
+   "event": 0
+  },
+  {
+   "text": "DTEND:20261029T035900Z",
+   "event": 0
+  },
+  {
+   "text": "SUMMARY:Assignment 04 - Due",
+   "event": 0
+  },
+  {
+   "text": "LOCATION:CP-264-A - Data Structures II",
+   "event": 0
+  },
+  {
+   "text": "DESCRIPTION:Assignments:\\nAssignment 04 - https://learn.example.edu/d2l/lms/dropbox/1\\n\\n\\nView event - https://learn.example.edu/d2l/le/calendar/1/event/1",
+   "event": 0
+  },
+  {
+   "text": "END:VEVENT",
+   "event": 0
+  },
+  {
+   "text": "BEGIN:VEVENT",
+   "event": 1
+  },
+  {
+   "text": "UID:a1b@example.edu",
+   "event": 1
+  },
+  {
+   "text": "DTSTAMP:20261020T120000Z",
+   "event": 1
+  },
+  {
+   "text": "DTSTART:20261029T035900Z",
+   "event": 1
+  },
+  {
+   "text": "DTEND:20261029T035900Z",
+   "event": 1
+  },
+  {
+   "text": "SUMMARY:Assignment 04 - Availability Ends",
+   "event": 1
+  },
+  {
+   "text": "LOCATION:CP-264-A - Data Structures II",
+   "event": 1
+  },
+  {
+   "text": "END:VEVENT",
+   "event": 1
+  },
+  {
+   "text": "BEGIN:VEVENT",
+   "event": 2
+  },
+  {
+   "text": "UID:a2@example.edu",
+   "event": 2
+  },
+  {
+   "text": "DTSTAMP:20261020T120000Z",
+   "event": 2
+  },
+  {
+   "text": "DTSTART:20261028T140000Z",
+   "event": 2
+  },
+  {
+   "text": "DTEND:20261028T140000Z",
+   "event": 2
+  },
+  {
+   "text": "SUMMARY:Lab 07 - Available",
+   "event": 2
+  },
+  {
+   "text": "LOCATION:CP-264-A - Data Structures II",
+   "event": 2
+  },
+  {
+   "text": "END:VEVENT",
+   "event": 2
+  },
+  {
+   "text": "BEGIN:VEVENT",
+   "event": 3
+  },
+  {
+   "text": "UID:a3@example.edu",
+   "event": 3
+  },
+  {
+   "text": "DTSTAMP:20261020T120000Z",
+   "event": 3
+  },
+  {
+   "text": "DTSTART:20261030T150000Z",
+   "event": 3
+  },
+  {
+   "text": "DTEND:20261030T150000Z",
+   "event": 3
+  },
+  {
+   "text": "SUMMARY:Quiz 6 (Week 7) - Availability Ends",
+   "event": 3
+  },
+  {
+   "text": "LOCATION:CP-213-A - Object-Oriented Programming",
+   "event": 3
+  },
+  {
+   "text": "DESCRIPTION:Quizzes:\\nQuiz 6 (Week 7) - https://learn.example.edu/d2l/lms/quizzing/quizzing.d2l?qi=3",
+   "event": 3
+  },
+  {
+   "text": "END:VEVENT",
+   "event": 3
+  },
+  {
+   "text": "BEGIN:VEVENT",
+   "event": 4
+  },
+  {
+   "text": "UID:a4@example.edu",
+   "event": 4
+  },
+  {
+   "text": "DTSTAMP:20261020T120000Z",
+   "event": 4
+  },
+  {
+   "text": "DTSTART;VALUE=DATE:20261105",
+   "event": 4
+  },
+  {
+   "text": "SUMMARY:Project Phase II - Due",
+   "event": 4
+  },
+  {
+   "text": "LOCATION:CP-220-PC-220-Waterloo Labs - Digital Electronics",
+   "event": 4
+  },
+  {
+   "text": "END:VEVENT",
+   "event": 4
+  },
+  {
+   "text": "BEGIN:VEVENT",
+   "event": 5
+  },
+  {
+   "text": "UID:a5@example.edu",
+   "event": 5
+  },
+  {
+   "text": "DTSTAMP:20261020T120000Z",
+   "event": 5
+  },
+  {
+   "text": "DTSTART:20261020T035900Z",
+   "event": 5
+  },
+  {
+   "text": "DTEND:20261020T035900Z",
+   "event": 5
+  },
+  {
+   "text": "SUMMARY:Reading Reflection 1 - Due",
+   "event": 5
+  },
+  {
+   "text": "LOCATION:ST-230-B - Probability",
+   "event": 5
+  },
+  {
+   "text": "END:VEVENT",
+   "event": 5
+  },
+  {
+   "text": "BEGIN:VEVENT",
+   "event": 6
+  },
+  {
+   "text": "UID:a6@example.edu",
+   "event": 6
+  },
+  {
+   "text": "DTSTAMP:20261020T120000Z",
+   "event": 6
+  },
+  {
+   "text": "DTSTART:20261110T180000Z",
+   "event": 6
+  },
+  {
+   "text": "DTEND:20261110T200000Z",
+   "event": 6
+  },
+  {
+   "text": "SUMMARY:Midterm",
+   "event": 6
+  },
+  {
+   "text": "LOCATION:Waterloo Campus LH 3094 (EC-120-VA2 - Intro To Microeconomics)",
+   "event": 6
+  },
+  {
+   "text": "END:VEVENT",
+   "event": 6
+  },
+  {
+   "text": "BEGIN:VEVENT",
+   "event": 7
+  },
+  {
+   "text": "UID:a7@example.edu",
+   "event": 7
+  },
+  {
+   "text": "DTSTAMP:20261020T120000Z",
+   "event": 7
+  },
+  {
+   "text": "DTSTART;VALUE=DATE:20261102",
+   "event": 7
+  },
+  {
+   "text": "SUMMARY:WEEK 8",
+   "event": 7
+  },
+  {
+   "text": "LOCATION:EC-120-VA2 - Intro To Microeconomics",
+   "event": 7
+  },
+  {
+   "text": "END:VEVENT",
+   "event": 7
+  },
+  {
+   "text": "BEGIN:VEVENT",
+   "event": 8
+  },
+  {
+   "text": "UID:a8@example.edu",
+   "event": 8
+  },
+  {
+   "text": "DTSTAMP:20261020T120000Z",
+   "event": 8
+  },
+  {
+   "text": "DTSTART;VALUE=DATE:20261115",
+   "event": 8
+  },
+  {
+   "text": "SUMMARY:Deadline for Final Exam Off Campus Proctor Form",
+   "event": 8
+  },
+  {
+   "text": "LOCATION:EC-120-VA2 - Intro To Microeconomics",
+   "event": 8
+  },
+  {
+   "text": "END:VEVENT",
+   "event": 8
+  },
+  {
+   "text": "BEGIN:VEVENT",
+   "event": 9
+  },
+  {
+   "text": "UID:a9@example.edu",
+   "event": 9
+  },
+  {
+   "text": "DTSTAMP:20261020T120000Z",
+   "event": 9
+  },
+  {
+   "text": "DTSTART:20261031T150000Z",
+   "event": 9
+  },
+  {
+   "text": "SUMMARY:Spooky study break with therapy dogs",
+   "event": 9
+  },
+  {
+   "text": "LOCATION:N1046 (Academic Integrity for Faculty of Science Students)",
+   "event": 9
+  },
+  {
+   "text": "END:VEVENT",
+   "event": 9
+  },
+  {
+   "text": "BEGIN:VEVENT",
+   "event": 10
+  },
+  {
+   "text": "UID:a10@example.edu",
+   "event": 10
+  },
+  {
+   "text": "DTSTAMP:20261020T120000Z",
+   "event": 10
+  },
+  {
+   "text": "DTSTART:20261031T150000Z",
+   "event": 10
+  },
+  {
+   "text": "SUMMARY:Cancelled Lab - Due",
+   "event": 10
+  },
+  {
+   "text": "LOCATION:CP-264-A - Data Structures II",
+   "event": 10
+  },
+  {
+   "text": "STATUS:CANCELLED",
+   "event": 10
+  },
+  {
+   "text": "END:VEVENT",
+   "event": 10
+  },
+  {
+   "text": "END:VCALENDAR",
+   "event": -1
+  }
+ ],
+ "fates": [
+  {
+   "summary": "Assignment 04 - Due",
+   "location": "CP-264-A - Data Structures II",
+   "kept": {
+    "course": "CP264",
+    "title": "Assignment 04",
+    "kind": "due"
+   },
+   "reason": ""
+  },
+  {
+   "summary": "Assignment 04 - Availability Ends",
+   "location": "CP-264-A - Data Structures II",
+   "kept": null,
+   "reason": "duplicate"
+  },
+  {
+   "summary": "Lab 07 - Available",
+   "location": "CP-264-A - Data Structures II",
+   "kept": null,
+   "reason": "opens, not due"
+  },
+  {
+   "summary": "Quiz 6 (Week 7) - Availability Ends",
+   "location": "CP-213-A - Object-Oriented Programming",
+   "kept": {
+    "course": "CP213",
+    "title": "Quiz 6 (Week 7)",
+    "kind": "closes"
+   },
+   "reason": ""
+  },
+  {
+   "summary": "Project Phase II - Due",
+   "location": "CP-220-PC-220-Waterloo Labs - Digital Electronics",
+   "kept": {
+    "course": "CP220",
+    "title": "Project Phase II",
+    "kind": "due"
+   },
+   "reason": ""
+  },
+  {
+   "summary": "Reading Reflection 1 - Due",
+   "location": "ST-230-B - Probability",
+   "kept": {
+    "course": "ST230",
+    "title": "Reading Reflection 1",
+    "kind": "due"
+   },
+   "reason": ""
+  },
+  {
+   "summary": "Midterm",
+   "location": "Waterloo Campus LH 3094 (EC-120-VA2 - Intro To Microeconomics)",
+   "kept": {
+    "course": "EC120",
+    "title": "Midterm",
+    "kind": "event"
+   },
+   "reason": ""
+  },
+  {
+   "summary": "WEEK 8",
+   "location": "EC-120-VA2 - Intro To Microeconomics",
+   "kept": null,
+   "reason": "not a deadline"
+  },
+  {
+   "summary": "Deadline for Final Exam Off Campus Proctor Form",
+   "location": "EC-120-VA2 - Intro To Microeconomics",
+   "kept": {
+    "course": "EC120",
+    "title": "Deadline for Final Exam Off Campus Proctor Form",
+    "kind": "event"
+   },
+   "reason": ""
+  },
+  {
+   "summary": "Spooky study break with therapy dogs",
+   "location": "N1046 (Academic Integrity for Faculty of Science Students)",
+   "kept": null,
+   "reason": "not a deadline"
+  },
+  {
+   "summary": "Cancelled Lab - Due",
+   "location": "CP-264-A - Data Structures II",
+   "kept": null,
+   "reason": "cancelled"
+  }
+ ],
+ "tests": [
+  [
+   {
+    "text": " "
+   },
+   {
+    "text": "✓",
+    "fg": "#7fd49a"
+   },
+   {
+    "text": " test/shared.test.ts "
+   },
+   {
+    "text": "(",
+    "fg": "#626873"
+   },
+   {
+    "text": "12 tests",
+    "fg": "#626873",
+    "bold": false
+   },
+   {
+    "text": ")",
+    "fg": "#626873",
+    "bold": false
+   },
+   {
+    "text": " 7",
+    "fg": "#7fd49a",
+    "bold": false
+   },
+   {
+    "text": "ms",
+    "fg": "#626873",
+    "bold": false
+   }
+  ],
+  [
+   {
+    "text": " "
+   },
+   {
+    "text": "✓",
+    "fg": "#7fd49a"
+   },
+   {
+    "text": " test/filter.test.ts "
+   },
+   {
+    "text": "(",
+    "fg": "#626873"
+   },
+   {
+    "text": "14 tests",
+    "fg": "#626873",
+    "bold": false
+   },
+   {
+    "text": ")",
+    "fg": "#626873",
+    "bold": false
+   },
+   {
+    "text": " 7",
+    "fg": "#7fd49a",
+    "bold": false
+   },
+   {
+    "text": "ms",
+    "fg": "#626873",
+    "bold": false
+   }
+  ],
+  [
+   {
+    "text": " "
+   },
+   {
+    "text": "✓",
+    "fg": "#7fd49a"
+   },
+   {
+    "text": " test/brightspace.test.ts "
+   },
+   {
+    "text": "(",
+    "fg": "#626873"
+   },
+   {
+    "text": "15 tests",
+    "fg": "#626873",
+    "bold": false
+   },
+   {
+    "text": ")",
+    "fg": "#626873",
+    "bold": false
+   },
+   {
+    "text": " 10",
+    "fg": "#7fd49a",
+    "bold": false
+   },
+   {
+    "text": "ms",
+    "fg": "#626873",
+    "bold": false
+   }
+  ],
+  [
+   {
+    "text": " "
+   },
+   {
+    "text": "✓",
+    "fg": "#7fd49a"
+   },
+   {
+    "text": " test/redact.test.ts "
+   },
+   {
+    "text": "(",
+    "fg": "#626873"
+   },
+   {
+    "text": "5 tests",
+    "fg": "#626873",
+    "bold": false
+   },
+   {
+    "text": ")",
+    "fg": "#626873",
+    "bold": false
+   },
+   {
+    "text": " 6",
+    "fg": "#7fd49a",
+    "bold": false
+   },
+   {
+    "text": "ms",
+    "fg": "#626873",
+    "bold": false
+   }
+  ],
+  [
+   {
+    "text": " "
+   },
+   {
+    "text": "✓",
+    "fg": "#7fd49a"
+   },
+   {
+    "text": " test/config.test.ts "
+   },
+   {
+    "text": "(",
+    "fg": "#626873"
+   },
+   {
+    "text": "4 tests",
+    "fg": "#626873",
+    "bold": false
+   },
+   {
+    "text": ")",
+    "fg": "#626873",
+    "bold": false
+   },
+   {
+    "text": " 27",
+    "fg": "#7fd49a",
+    "bold": false
+   },
+   {
+    "text": "ms",
+    "fg": "#626873",
+    "bold": false
+   }
+  ],
+  [
+   {
+    "text": " "
+   },
+   {
+    "text": "✓",
+    "fg": "#7fd49a"
+   },
+   {
+    "text": " test/render.test.ts "
+   },
+   {
+    "text": "(",
+    "fg": "#626873"
+   },
+   {
+    "text": "4 tests",
+    "fg": "#626873",
+    "bold": false
+   },
+   {
+    "text": ")",
+    "fg": "#626873",
+    "bold": false
+   },
+   {
+    "text": " 34",
+    "fg": "#7fd49a",
+    "bold": false
+   },
+   {
+    "text": "ms",
+    "fg": "#626873",
+    "bold": false
+   }
+  ],
+  [
+   {
+    "text": " "
+   },
+   {
+    "text": "✓",
+    "fg": "#7fd49a"
+   },
+   {
+    "text": " test/fetchFeed.test.ts "
+   },
+   {
+    "text": "(",
+    "fg": "#626873"
+   },
+   {
+    "text": "10 tests",
+    "fg": "#626873",
+    "bold": false
+   },
+   {
+    "text": ")",
+    "fg": "#626873",
+    "bold": false
+   },
+   {
+    "text": " 60",
+    "fg": "#7fd49a",
+    "bold": false
+   },
+   {
+    "text": "ms",
+    "fg": "#626873",
+    "bold": false
+   }
+  ],
+  [
+   {
+    "text": " "
+   },
+   {
+    "text": "✓",
+    "fg": "#7fd49a"
+   },
+   {
+    "text": " test/parse.test.ts "
+   },
+   {
+    "text": "(",
+    "fg": "#626873"
+   },
+   {
+    "text": "11 tests",
+    "fg": "#626873",
+    "bold": false
+   },
+   {
+    "text": ")",
+    "fg": "#626873",
+    "bold": false
+   },
+   {
+    "text": " 6",
+    "fg": "#7fd49a",
+    "bold": false
+   },
+   {
+    "text": "ms",
+    "fg": "#626873",
+    "bold": false
+   }
+  ],
+  [
+   {
+    "text": " "
+   },
+   {
+    "text": "✓",
+    "fg": "#7fd49a"
+   },
+   {
+    "text": " test/events.test.ts "
+   },
+   {
+    "text": "(",
+    "fg": "#626873"
+   },
+   {
+    "text": "6 tests",
+    "fg": "#626873",
+    "bold": false
+   },
+   {
+    "text": ")",
+    "fg": "#626873",
+    "bold": false
+   },
+   {
+    "text": " 4",
+    "fg": "#7fd49a",
+    "bold": false
+   },
+   {
+    "text": "ms",
+    "fg": "#626873",
+    "bold": false
+   }
+  ],
+  [
+   {
+    "text": " "
+   },
+   {
+    "text": "✓",
+    "fg": "#7fd49a"
+   },
+   {
+    "text": " test/ui.test.tsx "
+   },
+   {
+    "text": "(",
+    "fg": "#626873"
+   },
+   {
+    "text": "5 tests",
+    "fg": "#626873",
+    "bold": false
+   },
+   {
+    "text": ")",
+    "fg": "#626873",
+    "bold": false
+   },
+   {
+    "text": " 87",
+    "fg": "#7fd49a",
+    "bold": false
+   },
+   {
+    "text": "ms",
+    "fg": "#626873",
+    "bold": false
+   }
+  ],
+  [
+   {
+    "text": " Test Files ",
+    "fg": "#626873"
+   },
+   {
+    "text": " ",
+    "fg": "#626873",
+    "bold": false
+   },
+   {
+    "text": "10 passed",
+    "fg": "#7fd49a",
+    "bold": true
+   },
+   {
+    "text": " (10)",
+    "fg": "#626873",
+    "bold": false
+   }
+  ],
+  [
+   {
+    "text": "      Tests ",
+    "fg": "#626873"
+   },
+   {
+    "text": " ",
+    "fg": "#626873",
+    "bold": false
+   },
+   {
+    "text": "86 passed",
+    "fg": "#7fd49a",
+    "bold": true
+   },
+   {
+    "text": " (86)",
+    "fg": "#626873",
+    "bold": false
+   }
+  ],
+  [
+   {
+    "text": "   Start at ",
+    "fg": "#626873"
+   },
+   {
+    "text": " 06:39:40",
+    "fg": "#626873",
+    "bold": false
+   }
+  ],
+  [
+   {
+    "text": "   Duration ",
+    "fg": "#626873"
+   },
+   {
+    "text": " 496ms",
+    "fg": "#626873",
+    "bold": false
+   },
+   {
+    "text": " (import 48%, tests 26%, transform 21%, worker 5%)",
+    "fg": "#626873",
+    "bold": false
    }
   ]
  ]
