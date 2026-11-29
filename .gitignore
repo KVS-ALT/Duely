@@ -3,3 +3,9 @@ dist/
 *.ics
 !test/fixtures/*.ics
 .env
+
+# Music and video work files for the demo: kept local, never pushed
+*.mp3
+*.wav
+*Zone.Identifier
+media/
