@@ -1,7 +1,7 @@
 # duely
 
 [![CI](https://github.com/KVS-ALT/Duely/actions/workflows/ci.yml/badge.svg)](https://github.com/KVS-ALT/Duely/actions/workflows/ci.yml)
-[![npm](https://img.shields.io/npm/v/duely-cli?color=f5b841&label=npm)](https://www.npmjs.com/package/duely-cli)
+[![npm](https://img.shields.io/npm/v/cli-duely?color=f5b841&label=npm)](https://www.npmjs.com/package/cli-duely)
 [![license](https://img.shields.io/badge/license-MIT-626873)](LICENSE)
 
 **your Brightspace deadlines, right in your terminal.**
@@ -13,7 +13,7 @@ Brightspace makes you click through four menus to find out what's due tomorrow. 
 ## Try it in 5 seconds
 
 ```bash
-npx duely-cli --demo
+npx cli-duely --demo
 ```
 
 No account, no setup: that runs on a built-in sample feed so you can see what it does.
@@ -21,7 +21,7 @@ No account, no setup: that runs on a built-in sample feed so you can see what it
 ## Use it with your own courses
 
 ```bash
-npm install -g duely-cli
+npm install -g cli-duely
 duely setup
 duely
 ```
