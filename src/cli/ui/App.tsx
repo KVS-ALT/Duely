@@ -6,7 +6,7 @@ import { timeLeft } from "../../core/time.js";
 import type { Deadline } from "../../core/types.js";
 import { BAR_COLUMN, CourseGroup, FIXED_COLUMNS } from "./CourseGroup.js";
 import { Header } from "./Header.js";
-import { courseColor, palette } from "./theme.js";
+import { palette } from "./theme.js";
 
 export interface LoadResult {
   deadlines: Deadline[];
@@ -67,7 +67,7 @@ export function App(props: AppProps) {
   if (state.status === "loading") {
     return (
       <Box paddingX={1} marginY={1}>
-        <Text color={palette.mauve}>
+        <Text color={palette.accent}>
           <Spinner type="dots" />
         </Text>
         <Text> {props.loadingLabel}</Text>
@@ -77,12 +77,12 @@ export function App(props: AppProps) {
 
   if (state.status === "error") {
     return (
-      <Box width={width} borderStyle="round" borderColor={palette.red} paddingX={2} flexDirection="column" marginY={1}>
+      <Box width={width} borderStyle="single" borderColor={palette.red} paddingX={2} flexDirection="column" marginY={1}>
         <Text color={palette.red} bold>
           ✗ Couldn't load your deadlines
         </Text>
         <Text>{state.message}</Text>
-        <Text color={palette.dim}>Run `duely setup` to change your feed link, or `duely --demo` to try a sample.</Text>
+        <Text color={palette.fg3}>Run `duely setup` to change your feed link, or `duely --demo` to try a sample.</Text>
       </Box>
     );
   }
@@ -102,18 +102,18 @@ export function App(props: AppProps) {
 
       {state.result.staleSince && (
         <Box paddingX={1} marginTop={1}>
-          <Text color={palette.yellow}>
+          <Text color={palette.accent}>
             ⚠ Couldn't refresh the feed. Showing the copy from {timeLeft(state.result.staleSince, now)}.
           </Text>
         </Box>
       )}
 
       {list.length === 0 ? (
-        <Box borderStyle="round" borderColor={palette.green} paddingX={2} marginTop={1} flexDirection="column">
+        <Box borderStyle="single" borderColor={palette.green} paddingX={2} marginTop={1} flexDirection="column">
           <Text color={palette.green} bold>
             ✓ All clear
           </Text>
-          <Text color={palette.dim}>
+          <Text color={palette.fg3}>
             Nothing due in the next {props.days} days{props.course ? ` for ${props.course.toUpperCase()}` : ""}. Enjoy it.
           </Text>
         </Box>
@@ -123,7 +123,7 @@ export function App(props: AppProps) {
             <CourseGroup
               key={g.course}
               group={g}
-              color={courseColor(i)}
+              width={width}
               now={now}
               days={props.days}
               links={props.links}
@@ -135,7 +135,7 @@ export function App(props: AppProps) {
       )}
 
       <Box paddingX={1} marginTop={1}>
-        <Text color={palette.dim}>tip: {tip}</Text>
+        <Text color={palette.fg3}>tip: {tip}</Text>
       </Box>
     </Box>
   );

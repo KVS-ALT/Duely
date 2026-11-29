@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 import { parseArgs } from "node:util";
-import { render } from "ink";
+import { render, renderToString } from "ink";
 import pc from "picocolors";
 import { createElement } from "react";
 import { upcoming } from "../core/filter.js";
@@ -12,14 +12,15 @@ import { demoFeed } from "./demo.js";
 import { renderJson, renderNext, renderTable } from "./render.js";
 import { runSetup } from "./setup.js";
 import { App, type LoadResult } from "./ui/App.js";
+import { Logo } from "./ui/Logo.js";
 
 const HELP = `
-  ${pc.bold(pc.magenta("✦ duely"))}  See what's due, from your Brightspace calendar feed.
+  Your Brightspace deadlines, right in your terminal.
 
   ${pc.bold("Usage")}
     duely                    deadlines in the next 14 days
     duely --days 30          look further ahead
-    duely --course CP264     one course (matches the start: --course CP)
+    duely --course CP264     one course (--course CP matches all CP)
     duely --next             just the next deadline, on one line
     duely --json             machine-readable output
     duely --demo             try it with a sample feed
@@ -51,8 +52,11 @@ const { values, positionals } = parseArgs({
   },
 });
 
+// The big logo only appears in a real terminal; piped help stays plain text.
+const logo = () => (process.stdout.isTTY ? `\n${renderToString(createElement(Logo))}\n` : "");
+
 if (values.help) {
-  console.log(HELP);
+  console.log(logo() + HELP);
   process.exit(0);
 }
 
