@@ -28,7 +28,11 @@ export function demoFeed(now = new Date()): string {
   const lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//D2L//NONSGML v1.0//EN"];
 
   ITEMS.forEach((item, i) => {
+    // Realistic times: anything a day or more away is due at 11:59 PM, like real assignments.
+    // Closer items land at :59 of their hour, so the countdown still reads correctly.
     const due = new Date(now.getTime() + item.inHours * 3_600_000);
+    if (item.inHours >= 24) due.setHours(23, 59, 0, 0);
+    else due.setMinutes(59, 0, 0);
     lines.push(
       "BEGIN:VEVENT",
       `UID:duely-demo-${i}@example.edu`,
