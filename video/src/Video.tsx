@@ -437,7 +437,7 @@ function Session({ vertical, font }: { vertical: boolean; font: number }) {
           { at: 70, text: "or just ask for the next thing due" },
           { at: 74, text: "or get JSON to plug into your own scripts" },
           { at: 80, text: "your private link is never printed, logged or uploaded" },
-          { at: 85, text: "86 tests, run on Linux and Windows on every push" },
+          { at: 85, text: "86 automated tests check every change, on Linux and Windows" },
         ]}
       />
       <Stage vertical={vertical}>
