@@ -1,6 +1,6 @@
 {
   "name": "duely-cli",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "See what's due. Deadlines from your Brightspace calendar feed, right in your terminal.",
   "type": "module",
   "license": "MIT",
