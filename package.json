@@ -1,14 +1,26 @@
 {
   "name": "duely-cli",
   "version": "0.1.0",
-  "description": "See what's due. Deadlines from your LMS calendar, right in your terminal.",
+  "description": "See what's due. Deadlines from your Brightspace calendar feed, right in your terminal.",
   "type": "module",
   "license": "MIT",
   "author": "Keith Singh",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KVS-ALT/Duely.git"
+  },
+  "homepage": "https://github.com/KVS-ALT/Duely#readme",
+  "keywords": ["brightspace", "d2l", "lms", "ical", "deadlines", "students", "cli"],
+  "bin": {
+    "duely": "dist/cli.js"
+  },
+  "files": ["dist"],
   "scripts": {
     "dev": "tsx src/cli/index.ts",
+    "build": "tsup",
     "test": "vitest run",
-    "typecheck": "tsc"
+    "typecheck": "tsc",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
   },
   "engines": {
     "node": ">=22"

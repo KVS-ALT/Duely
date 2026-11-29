@@ -1,5 +1,6 @@
 import { createServer, type Server } from "node:http";
 import type { AddressInfo } from "node:net";
+import { fileURLToPath } from "node:url";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { FeedError, fetchFeed, isUrl, normalizeFeedUrl } from "../src/core/fetchFeed.js";
 
@@ -64,7 +65,8 @@ describe("fetchFeed", () => {
   });
 
   it("reads a local .ics file", async () => {
-    const path = new URL("./fixtures/brightspace.sample.ics", import.meta.url).pathname;
+    // fileURLToPath gives a real path on every OS (.pathname gives "/C:/..." on Windows, which breaks).
+    const path = fileURLToPath(new URL("./fixtures/brightspace.sample.ics", import.meta.url));
     expect(await fetchFeed(path)).toContain("BEGIN:VCALENDAR");
   });
 
