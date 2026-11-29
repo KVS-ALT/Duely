@@ -112,9 +112,9 @@ export function Window({
 export function PromptLine({ command, typed, cursor }: { command: string; typed: number; cursor: boolean }) {
   return (
     <span style={{ color: C.fg1 }}>
-      <span style={{ color: C.accent }}>$ </span>
+      <span style={{ color: C.brand }}>$ </span>
       {command.slice(0, typed)}
-      <span style={{ background: cursor ? C.accent : "transparent" }}> </span>
+      <span style={{ background: cursor ? C.brand : "transparent" }}> </span>
     </span>
   );
 }
