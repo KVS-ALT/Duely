@@ -1,7 +1,7 @@
 # duely
 
 [![CI](https://github.com/KVS-ALT/Duely/actions/workflows/ci.yml/badge.svg)](https://github.com/KVS-ALT/Duely/actions/workflows/ci.yml)
-[![npm](https://img.shields.io/npm/v/cli-duely?color=f5b841&label=npm)](https://www.npmjs.com/package/cli-duely)
+[![npm](https://img.shields.io/npm/v/cli-duely?color=7cc4ff&label=npm)](https://www.npmjs.com/package/cli-duely)
 [![license](https://img.shields.io/badge/license-MIT-626873)](LICENSE)
 
 **your Brightspace deadlines, right in your terminal.**
