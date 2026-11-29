@@ -1,0 +1,885 @@
+{
+ "width": 84,
+ "main": [
+  [
+   {
+    "text": "┌──────────────────────────────────────────────────────────────────────────────────┐",
+    "fg": "#2f333a"
+   }
+  ],
+  [
+   {
+    "text": "│",
+    "fg": "#2f333a"
+   },
+   {
+    "text": " "
+   },
+   {
+    "text": "due",
+    "fg": "#0e0f11",
+    "bold": true,
+    "bg": "#f5b841"
+   },
+   {
+    "text": "ly",
+    "fg": "#e8e9eb",
+    "bold": true
+   },
+   {
+    "text": "  see what's due.",
+    "fg": "#626873",
+    "bold": false
+   },
+   {
+    "text": "                                     ",
+    "bold": false
+   },
+   {
+    "text": "Thu, Nov 26 · 1:00 PM",
+    "fg": "#626873",
+    "bold": false
+   },
+   {
+    "text": " ",
+    "bold": false
+   },
+   {
+    "text": "│",
+    "fg": "#2f333a",
+    "bold": false
+   }
+  ],
+  [
+   {
+    "text": "│",
+    "fg": "#2f333a"
+   },
+   {
+    "text": "                                                                                  "
+   },
+   {
+    "text": "│",
+    "fg": "#2f333a"
+   }
+  ],
+  [
+   {
+    "text": "│",
+    "fg": "#2f333a"
+   },
+   {
+    "text": " "
+   },
+   {
+    "text": "6 deadlines",
+    "fg": "#e8e9eb",
+    "bold": true
+   },
+   {
+    "text": " in the next 14 days",
+    "fg": "#a8adb5",
+    "bold": false
+   },
+   {
+    "text": "     ",
+    "bold": false
+   },
+   {
+    "text": "● 2 within 24h",
+    "fg": "#ff9b45",
+    "bold": false
+   },
+   {
+    "text": "  ",
+    "bold": false
+   },
+   {
+    "text": "● 2 within 3 days",
+    "fg": "#f5b841",
+    "bold": false
+   },
+   {
+    "text": "  ",
+    "bold": false
+   },
+   {
+    "text": "● 2 later",
+    "fg": "#7fd49a",
+    "bold": false
+   },
+   {
+    "text": " ",
+    "bold": false
+   },
+   {
+    "text": "│",
+    "fg": "#2f333a",
+    "bold": false
+   }
+  ],
+  [
+   {
+    "text": "└──────────────────────────────────────────────────────────────────────────────────┘",
+    "fg": "#2f333a"
+   }
+  ],
+  [],
+  [
+   {
+    "text": " "
+   },
+   {
+    "text": "CP264",
+    "bold": true,
+    "fg": "#e8e9eb"
+   },
+   {
+    "text": "  Data Structures II",
+    "bold": false,
+    "fg": "#626873"
+   },
+   {
+    "text": " ──────────────────────────────────────────────────── ",
+    "bold": false,
+    "fg": "#2f333a"
+   },
+   {
+    "text": "2",
+    "bold": false,
+    "fg": "#626873"
+   }
+  ],
+  [
+   {
+    "text": "  "
+   },
+   {
+    "text": "●",
+    "fg": "#ff9b45"
+   },
+   {
+    "text": "  "
+   },
+   {
+    "text": "Assignment 04",
+    "fg": "#e8e9eb"
+   },
+   {
+    "text": "           "
+   },
+   {
+    "text": "due",
+    "fg": "#f5b841"
+   },
+   {
+    "text": "     "
+   },
+   {
+    "text": "Thu, Nov 26",
+    "fg": "#a8adb5"
+   },
+   {
+    "text": "  "
+   },
+   {
+    "text": "6:59 PM",
+    "fg": "#a8adb5"
+   },
+   {
+    "text": "   "
+   },
+   {
+    "text": "━━━━━━━━━━",
+    "fg": "#ff9b45"
+   },
+   {
+    "text": "        "
+   },
+   {
+    "text": "in 5h",
+    "fg": "#ff9b45",
+    "bold": true
+   }
+  ],
+  [
+   {
+    "text": "  "
+   },
+   {
+    "text": "●",
+    "fg": "#f5b841"
+   },
+   {
+    "text": "  "
+   },
+   {
+    "text": "Lab 06",
+    "fg": "#e8e9eb"
+   },
+   {
+    "text": "                  "
+   },
+   {
+    "text": "closes",
+    "fg": "#ff8a7a"
+   },
+   {
+    "text": "  "
+   },
+   {
+    "text": "Sat, Nov 28",
+    "fg": "#a8adb5"
+   },
+   {
+    "text": "  "
+   },
+   {
+    "text": "11:59 PM",
+    "fg": "#a8adb5"
+   },
+   {
+    "text": "  "
+   },
+   {
+    "text": "━━━━━━━━",
+    "fg": "#f5b841"
+   },
+   {
+    "text": "━━",
+    "fg": "#2f333a"
+   },
+   {
+    "text": "    "
+   },
+   {
+    "text": "in 2d 10h",
+    "fg": "#f5b841",
+    "bold": true
+   }
+  ],
+  [],
+  [
+   {
+    "text": " "
+   },
+   {
+    "text": "CP213",
+    "bold": true,
+    "fg": "#e8e9eb"
+   },
+   {
+    "text": "  Object-Oriented Programming",
+    "bold": false,
+    "fg": "#626873"
+   },
+   {
+    "text": " ─────────────────────────────────────────── ",
+    "bold": false,
+    "fg": "#2f333a"
+   },
+   {
+    "text": "2",
+    "bold": false,
+    "fg": "#626873"
+   }
+  ],
+  [
+   {
+    "text": "  "
+   },
+   {
+    "text": "●",
+    "fg": "#ff9b45"
+   },
+   {
+    "text": "  "
+   },
+   {
+    "text": "Project Milestone 2",
+    "fg": "#e8e9eb"
+   },
+   {
+    "text": "     "
+   },
+   {
+    "text": "due",
+    "fg": "#f5b841"
+   },
+   {
+    "text": "     "
+   },
+   {
+    "text": "Fri, Nov 27",
+    "fg": "#a8adb5"
+   },
+   {
+    "text": "  "
+   },
+   {
+    "text": "9:59 AM",
+    "fg": "#a8adb5"
+   },
+   {
+    "text": "   "
+   },
+   {
+    "text": "━━━━━━━━━",
+    "fg": "#ff9b45"
+   },
+   {
+    "text": "━",
+    "fg": "#2f333a"
+   },
+   {
+    "text": "       "
+   },
+   {
+    "text": "in 20h",
+    "fg": "#ff9b45",
+    "bold": true
+   }
+  ],
+  [
+   {
+    "text": "  "
+   },
+   {
+    "text": "●",
+    "fg": "#7fd49a"
+   },
+   {
+    "text": "  "
+   },
+   {
+    "text": "Quiz 6 (Week 7)",
+    "fg": "#a8adb5"
+   },
+   {
+    "text": "         "
+   },
+   {
+    "text": "closes",
+    "fg": "#ff8a7a"
+   },
+   {
+    "text": "  "
+   },
+   {
+    "text": "Mon, Nov 30",
+    "fg": "#626873"
+   },
+   {
+    "text": "  "
+   },
+   {
+    "text": "11:59 PM",
+    "fg": "#626873"
+   },
+   {
+    "text": "  "
+   },
+   {
+    "text": "━━━━━━━",
+    "fg": "#7fd49a"
+   },
+   {
+    "text": "━━━",
+    "fg": "#2f333a"
+   },
+   {
+    "text": "        "
+   },
+   {
+    "text": "in 4d",
+    "fg": "#7fd49a"
+   }
+  ],
+  [],
+  [
+   {
+    "text": " "
+   },
+   {
+    "text": "MA238",
+    "bold": true,
+    "fg": "#e8e9eb"
+   },
+   {
+    "text": "  Discrete Mathematics",
+    "bold": false,
+    "fg": "#626873"
+   },
+   {
+    "text": " ────────────────────────────────────────────────── ",
+    "bold": false,
+    "fg": "#2f333a"
+   },
+   {
+    "text": "2",
+    "bold": false,
+    "fg": "#626873"
+   }
+  ],
+  [
+   {
+    "text": "  "
+   },
+   {
+    "text": "●",
+    "fg": "#f5b841"
+   },
+   {
+    "text": "  "
+   },
+   {
+    "text": "Problem Set 5",
+    "fg": "#e8e9eb"
+   },
+   {
+    "text": "           "
+   },
+   {
+    "text": "due",
+    "fg": "#f5b841"
+   },
+   {
+    "text": "     "
+   },
+   {
+    "text": "Sat, Nov 28",
+    "fg": "#a8adb5"
+   },
+   {
+    "text": "  "
+   },
+   {
+    "text": "11:59 PM",
+    "fg": "#a8adb5"
+   },
+   {
+    "text": "  "
+   },
+   {
+    "text": "━━━━━━━━",
+    "fg": "#f5b841"
+   },
+   {
+    "text": "━━",
+    "fg": "#2f333a"
+   },
+   {
+    "text": "    "
+   },
+   {
+    "text": "in 2d 10h",
+    "fg": "#f5b841",
+    "bold": true
+   }
+  ],
+  [
+   {
+    "text": "  "
+   },
+   {
+    "text": "●",
+    "fg": "#7fd49a"
+   },
+   {
+    "text": "  "
+   },
+   {
+    "text": "Problem Set 6",
+    "fg": "#a8adb5"
+   },
+   {
+    "text": "           "
+   },
+   {
+    "text": "due",
+    "fg": "#f5b841"
+   },
+   {
+    "text": "     "
+   },
+   {
+    "text": "Thu, Dec 3",
+    "fg": "#626873"
+   },
+   {
+    "text": "   "
+   },
+   {
+    "text": "11:59 PM",
+    "fg": "#626873"
+   },
+   {
+    "text": "  "
+   },
+   {
+    "text": "━━━━━",
+    "fg": "#7fd49a"
+   },
+   {
+    "text": "━━━━━",
+    "fg": "#2f333a"
+   },
+   {
+    "text": "        "
+   },
+   {
+    "text": "in 7d",
+    "fg": "#7fd49a"
+   }
+  ],
+  [],
+  [
+   {
+    "text": " "
+   },
+   {
+    "text": "tip: duely --json pipes your deadlines into other tools",
+    "fg": "#626873"
+   }
+  ]
+ ],
+ "course": [
+  [
+   {
+    "text": "┌──────────────────────────────────────────────────────────────────────────────────┐",
+    "fg": "#2f333a"
+   }
+  ],
+  [
+   {
+    "text": "│",
+    "fg": "#2f333a"
+   },
+   {
+    "text": " "
+   },
+   {
+    "text": "due",
+    "fg": "#0e0f11",
+    "bold": true,
+    "bg": "#f5b841"
+   },
+   {
+    "text": "ly",
+    "fg": "#e8e9eb",
+    "bold": true
+   },
+   {
+    "text": "  see what's due.",
+    "fg": "#626873",
+    "bold": false
+   },
+   {
+    "text": "                                     ",
+    "bold": false
+   },
+   {
+    "text": "Thu, Nov 26 · 1:00 PM",
+    "fg": "#626873",
+    "bold": false
+   },
+   {
+    "text": " ",
+    "bold": false
+   },
+   {
+    "text": "│",
+    "fg": "#2f333a",
+    "bold": false
+   }
+  ],
+  [
+   {
+    "text": "│",
+    "fg": "#2f333a"
+   },
+   {
+    "text": "                                                                                  "
+   },
+   {
+    "text": "│",
+    "fg": "#2f333a"
+   }
+  ],
+  [
+   {
+    "text": "│",
+    "fg": "#2f333a"
+   },
+   {
+    "text": " "
+   },
+   {
+    "text": "2 deadlines",
+    "fg": "#e8e9eb",
+    "bold": true
+   },
+   {
+    "text": " in the next 14 days for CP264",
+    "fg": "#a8adb5",
+    "bold": false
+   },
+   {
+    "text": "      ",
+    "bold": false
+   },
+   {
+    "text": "● 1 within 24h",
+    "fg": "#ff9b45",
+    "bold": false
+   },
+   {
+    "text": "  ",
+    "bold": false
+   },
+   {
+    "text": "● 1 within 3 days",
+    "fg": "#f5b841",
+    "bold": false
+   },
+   {
+    "text": " ",
+    "bold": false
+   },
+   {
+    "text": "│",
+    "fg": "#2f333a",
+    "bold": false
+   }
+  ],
+  [
+   {
+    "text": "└──────────────────────────────────────────────────────────────────────────────────┘",
+    "fg": "#2f333a"
+   }
+  ],
+  [],
+  [
+   {
+    "text": " "
+   },
+   {
+    "text": "CP264",
+    "bold": true,
+    "fg": "#e8e9eb"
+   },
+   {
+    "text": "  Data Structures II",
+    "bold": false,
+    "fg": "#626873"
+   },
+   {
+    "text": " ──────────────────────────────────────────────────── ",
+    "bold": false,
+    "fg": "#2f333a"
+   },
+   {
+    "text": "2",
+    "bold": false,
+    "fg": "#626873"
+   }
+  ],
+  [
+   {
+    "text": "  "
+   },
+   {
+    "text": "●",
+    "fg": "#ff9b45"
+   },
+   {
+    "text": "  "
+   },
+   {
+    "text": "Assignment 04",
+    "fg": "#e8e9eb"
+   },
+   {
+    "text": "           "
+   },
+   {
+    "text": "due",
+    "fg": "#f5b841"
+   },
+   {
+    "text": "     "
+   },
+   {
+    "text": "Thu, Nov 26",
+    "fg": "#a8adb5"
+   },
+   {
+    "text": "  "
+   },
+   {
+    "text": "6:59 PM",
+    "fg": "#a8adb5"
+   },
+   {
+    "text": "   "
+   },
+   {
+    "text": "━━━━━━━━━━",
+    "fg": "#ff9b45"
+   },
+   {
+    "text": "        "
+   },
+   {
+    "text": "in 5h",
+    "fg": "#ff9b45",
+    "bold": true
+   }
+  ],
+  [
+   {
+    "text": "  "
+   },
+   {
+    "text": "●",
+    "fg": "#f5b841"
+   },
+   {
+    "text": "  "
+   },
+   {
+    "text": "Lab 06",
+    "fg": "#e8e9eb"
+   },
+   {
+    "text": "                  "
+   },
+   {
+    "text": "closes",
+    "fg": "#ff8a7a"
+   },
+   {
+    "text": "  "
+   },
+   {
+    "text": "Sat, Nov 28",
+    "fg": "#a8adb5"
+   },
+   {
+    "text": "  "
+   },
+   {
+    "text": "11:59 PM",
+    "fg": "#a8adb5"
+   },
+   {
+    "text": "  "
+   },
+   {
+    "text": "━━━━━━━━",
+    "fg": "#f5b841"
+   },
+   {
+    "text": "━━",
+    "fg": "#2f333a"
+   },
+   {
+    "text": "    "
+   },
+   {
+    "text": "in 2d 10h",
+    "fg": "#f5b841",
+    "bold": true
+   }
+  ],
+  [],
+  [
+   {
+    "text": " "
+   },
+   {
+    "text": "tip: duely --json pipes your deadlines into other tools",
+    "fg": "#626873"
+   }
+  ]
+ ],
+ "next": [
+  [
+   {
+    "text": "CP264",
+    "bold": true
+   },
+   {
+    "text": " Assignment 04 ",
+    "bold": false
+   },
+   {
+    "text": "· due in 5h",
+    "bold": false,
+    "fg": "#ff6161"
+   }
+  ]
+ ],
+ "logo": [
+  [
+   {
+    "text": " "
+   },
+   {
+    "text": "    █           ",
+    "bg": "#f5b841",
+    "fg": "#0e0f11"
+   },
+   {
+    "text": " █      ",
+    "fg": "#e8e9eb"
+   }
+  ],
+  [
+   {
+    "text": " "
+   },
+   {
+    "text": " ▄▀▀█ █  █ ▄██▄ ",
+    "bg": "#f5b841",
+    "fg": "#0e0f11"
+   },
+   {
+    "text": " █  █  █",
+    "fg": "#e8e9eb"
+   }
+  ],
+  [
+   {
+    "text": " "
+   },
+   {
+    "text": " ▀▄▄█ ▀▄▄█ ▀▄▄▄ ",
+    "bg": "#f5b841",
+    "fg": "#0e0f11"
+   },
+   {
+    "text": " ▀▄ ▀▄▄█",
+    "fg": "#e8e9eb"
+   },
+   {
+    "text": "   see what's due.",
+    "fg": "#626873"
+   }
+  ],
+  [
+   {
+    "text": " "
+   },
+   {
+    "text": "                ",
+    "bg": "#f5b841",
+    "fg": "#0e0f11"
+   },
+   {
+    "text": "    ▄▄▄▀",
+    "fg": "#e8e9eb"
+   }
+  ]
+ ]
+}
