@@ -9,7 +9,8 @@ const LOGO = (captures as unknown as { logo: Lines }).logo;
 /** The real half-block "duely" logo, drawn big. Tagline stripped: the thumbnail has its own text. */
 function BlockLogo({ size }: { size: number }) {
   return (
-    <div style={{ fontFamily: FONTS.terminal, fontSize: size, lineHeight: 1, whiteSpace: "pre" }}>
+    // The captured logo starts with one column of padding; pull it back so it lines up with the text below.
+    <div style={{ fontFamily: FONTS.terminal, fontSize: size, lineHeight: 1, whiteSpace: "pre", marginLeft: "-0.602em" }}>
       {LOGO.map((line, i) => (
         <div key={i} style={{ height: size }}>
           {line.map((p, j) =>
@@ -48,16 +49,17 @@ function Rows({ size }: { size: number }) {
   );
 }
 
-function TerminalCard({ children, width }: { children: React.ReactNode; width: number }) {
+function TerminalCard({ children, width, promptSize = 34 }: { children: React.ReactNode; width: number; promptSize?: number }) {
+  const s = promptSize / 34; // scale the window chrome with the text
   return (
-    <div style={{ width, background: C.window, border: `2px solid ${C.rule}`, borderRadius: 14 }}>
-      <div style={{ display: "flex", gap: 10, padding: "18px 22px", borderBottom: `2px solid ${C.rule}` }}>
+    <div style={{ width, background: C.window, border: `2px solid ${C.rule}`, borderRadius: 14 * s }}>
+      <div style={{ display: "flex", gap: 10 * s, padding: `${18 * s}px ${22 * s}px`, borderBottom: `2px solid ${C.rule}` }}>
         {[0, 1, 2].map((i) => (
-          <div key={i} style={{ width: 16, height: 16, borderRadius: 8, background: C.rule }} />
+          <div key={i} style={{ width: 16 * s, height: 16 * s, borderRadius: 8 * s, background: C.rule }} />
         ))}
       </div>
-      <div style={{ padding: "26px 34px 30px" }}>
-        <div style={{ fontFamily: FONTS.terminal, fontSize: 34, marginBottom: 18, color: C.fg1 }}>
+      <div style={{ padding: `${26 * s}px ${34 * s}px ${30 * s}px` }}>
+        <div style={{ fontFamily: FONTS.terminal, fontSize: promptSize, marginBottom: 18 * s, color: C.fg1 }}>
           <span style={{ color: C.brand }}>$ </span>duely
         </div>
         {children}
@@ -84,6 +86,28 @@ export function ThumbA() {
       <div style={{ fontFamily: FONTS.text, fontWeight: 600, fontSize: 34, color: C.fg3 }}>
         <span style={{ color: C.brand }}>$</span> npx cli-duely --demo
       </div>
+    </AbsoluteFill>
+  );
+}
+
+/** Direction A, wide (1280×640): GitHub's social preview, the card shown when the repo link is shared. */
+export function ThumbAWide() {
+  return (
+    <AbsoluteFill style={{ background: C.bg, padding: "0 64px", flexDirection: "row", alignItems: "center", justifyContent: "space-between" }}>
+      <div style={{ display: "flex", flexDirection: "column", gap: 40 }}>
+        <BlockLogo size={36} />
+        <div style={{ fontFamily: FONTS.display, fontWeight: 800, fontSize: 44, lineHeight: 1.12, letterSpacing: "-0.04em", color: C.fg1 }}>
+          my D2L deadlines,
+          <br />
+          in my <span style={{ color: C.brand }}>terminal.</span>
+        </div>
+        <div style={{ fontFamily: FONTS.text, fontWeight: 600, fontSize: 24, color: C.fg3 }}>
+          <span style={{ color: C.brand }}>$</span> npx cli-duely --demo
+        </div>
+      </div>
+      <TerminalCard width={560} promptSize={22}>
+        <Rows size={21} />
+      </TerminalCard>
     </AbsoluteFill>
   );
 }
