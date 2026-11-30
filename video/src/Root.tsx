@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
-import { Composition, continueRender, delayRender, staticFile } from "remotion";
+import { Composition, continueRender, delayRender, staticFile, Still } from "remotion";
 import { FPS, TOTAL_FRAMES } from "./beats";
+import { ThumbA, ThumbB } from "./Thumbnail";
 import { DuelyVideo } from "./Video";
 
 // Load the design system fonts before any frame is drawn, so no frame renders with a fallback font.
@@ -43,6 +44,9 @@ export function Root() {
       <Composition id="Duely" component={LinkedIn} width={1080} height={1350} fps={FPS} durationInFrames={TOTAL_FRAMES} />
       {/* 16:9, silent, for the GitHub README. */}
       <Composition id="DuelyReadme" component={Readme} width={1920} height={1080} fps={FPS} durationInFrames={TOTAL_FRAMES} />
+      {/* Custom LinkedIn video thumbnails, same 4:5 shape as the video. */}
+      <Still id="ThumbA" component={() => <WithFonts><ThumbA /></WithFonts>} width={1080} height={1350} />
+      <Still id="ThumbB" component={() => <WithFonts><ThumbB /></WithFonts>} width={1080} height={1350} />
     </>
   );
 }
